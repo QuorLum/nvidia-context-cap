@@ -1,4 +1,4 @@
-# opencode-context-cap
+# nvidia-context-cap
 
 An OpenCode V2 plugin that caps overstated model context windows so OpenCode auto-compacts at a realistic point and the context meter reflects usable capacity.
 
@@ -69,8 +69,8 @@ OpenCode V2 automatically loads immediate plugin directories from `~/.config/ope
 
 ```bash
 mkdir -p ~/.config/opencode/plugins
-git clone https://github.com/QuorLum/opencode-context-cap.git \
-  ~/.config/opencode/plugins/opencode-context-cap
+git clone https://github.com/QuorLum/nvidia-context-cap.git \
+  ~/.config/opencode/plugins/nvidia-context-cap
 ```
 
 OpenCode detects the new plugin and reloads it automatically. If it does not appear in `opencode plugin list`, restart the background service:
@@ -87,8 +87,8 @@ Place the plugin outside the auto-discovered directory:
 
 ```bash
 mkdir -p ~/.config/opencode/plugin-src
-git clone https://github.com/QuorLum/opencode-context-cap.git \
-  ~/.config/opencode/plugin-src/opencode-context-cap
+git clone https://github.com/QuorLum/nvidia-context-cap.git \
+  ~/.config/opencode/plugin-src/nvidia-context-cap
 ```
 
 Then add it to `~/.config/opencode/opencode.jsonc` (or a project `opencode.jsonc`):
@@ -97,7 +97,7 @@ Then add it to `~/.config/opencode/opencode.jsonc` (or a project `opencode.jsonc
 {
   "plugins": [
     {
-      "package": "/home/you/.config/opencode/plugin-src/opencode-context-cap",
+      "package": "/home/you/.config/opencode/plugin-src/nvidia-context-cap",
       "options": {
         "providers": ["nvidia"],
         "maxContext": 300000
@@ -174,7 +174,7 @@ Example output after applying the default cap to a `nvidia/z-ai/glm-5.3-flash` s
 
 - **Option A:** delete the plugin directory and restart/reload OpenCode:
   ```bash
-  rm -rf ~/.config/opencode/plugins/opencode-context-cap
+  rm -rf ~/.config/opencode/plugins/nvidia-context-cap
   ```
 - **Option B:** remove the plugin entry from the `plugins` array in `opencode.jsonc`.
 
@@ -220,7 +220,7 @@ export default Plugin.define({
 })
 ```
 
-To test changes locally, place or clone the repository under `~/.config/opencode/plugins/opencode-context-cap`, then verify with the commands in [Verify](#verify). Plugin changes under the config directory are reloaded by the running server.
+To test changes locally, place or clone the repository under `~/.config/opencode/plugins/nvidia-context-cap`, then verify with the commands in [Verify](#verify). Plugin changes under the config directory are reloaded by the running server.
 
 Reference: [OpenCode plugin documentation — Server](https://opencode.ai/docs/build/plugins/server/) and [Configure plugins](https://opencode.ai/docs/plugins/).
 

@@ -1,5 +1,5 @@
 {
-  "name": "opencode-context-cap",
+  "name": "nvidia-context-cap",
   "version": "1.0.0",
   "description": "OpenCode V2 plugin that caps overstated model context windows so auto-compaction triggers at a realistic context usage.",
   "type": "module",

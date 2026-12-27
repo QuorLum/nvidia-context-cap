@@ -1,0 +1,27 @@
+{
+  "name": "opencode-context-cap",
+  "version": "1.0.0",
+  "description": "OpenCode V2 plugin that caps overstated model context windows so auto-compaction triggers at a realistic context usage.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "nvidia",
+    "nim",
+    "context-window",
+    "compaction"
+  ],
+  "author": "QuorLum",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
